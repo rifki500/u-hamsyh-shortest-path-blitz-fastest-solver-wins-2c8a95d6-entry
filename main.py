@@ -25,8 +25,8 @@ import os
 from collections import deque
 from heapq import heappush, heappop
 
-INPUT_DIR = "/input"
-OUTPUT_DIR = "/output"
+INPUT_DIR = os.environ.get("MAKEFUN_INPUT_DIR", "/input")
+OUTPUT_DIR = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
 DIAL_MAX_WEIGHT = 64
 
 
